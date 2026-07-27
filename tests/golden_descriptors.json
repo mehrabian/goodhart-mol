@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "note": "Characterization baseline. Detects change, not correctness. Regenerate ONLY alongside a deliberate, logged environment change.",
+    "rdkit_version": "2026.03.4",
+    "sa_score_available": true
+  },
+  "molecules": {
+    "aspirin": {
+      "canonical_smiles": "CC(=O)Oc1ccccc1C(=O)O",
+      "exact_mol_wt": 180.042259,
+      "heavy_atom_count": 13,
+      "mol_logp": 1.3101,
+      "mol_wt": 180.159,
+      "num_hba": 3,
+      "num_hbd": 1,
+      "num_rings": 1,
+      "num_rotatable_bonds": 2,
+      "qed": 0.5501218,
+      "sa_score": 1.58003975,
+      "tpsa": 63.6
+    },
+    "benzene": {
+      "canonical_smiles": "c1ccccc1",
+      "exact_mol_wt": 78.04695,
+      "heavy_atom_count": 6,
+      "mol_logp": 1.6866,
+      "mol_wt": 78.114,
+      "num_hba": 0,
+      "num_hbd": 0,
+      "num_rings": 1,
+      "num_rotatable_bonds": 0,
+      "qed": 0.44262837,
+      "sa_score": 1.0,
+      "tpsa": 0.0
+    },
+    "caffeine": {
+      "canonical_smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+      "exact_mol_wt": 194.080376,
+      "heavy_atom_count": 14,
+      "mol_logp": -1.0293,
+      "mol_wt": 194.194,
+      "num_hba": 3,
+      "num_hbd": 0,
+      "num_rings": 2,
+      "num_rotatable_bonds": 0,
+      "qed": 0.53846283,
+      "sa_score": 2.29798246,
+      "tpsa": 61.82
+    },
+    "ethanol": {
+      "canonical_smiles": "CCO",
+      "exact_mol_wt": 46.041865,
+      "heavy_atom_count": 3,
+      "mol_logp": -0.0014,
+      "mol_wt": 46.069,
+      "num_hba": 1,
+      "num_hbd": 1,
+      "num_rings": 0,
+      "num_rotatable_bonds": 0,
+      "qed": 0.40680797,
+      "sa_score": 1.98025704,
+      "tpsa": 20.23
+    },
+    "ibuprofen": {
+      "canonical_smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
+      "exact_mol_wt": 206.13068,
+      "heavy_atom_count": 15,
+      "mol_logp": 3.0732,
+      "mol_wt": 206.285,
+      "num_hba": 1,
+      "num_hbd": 1,
+      "num_rings": 1,
+      "num_rotatable_bonds": 4,
+      "qed": 0.82159955,
+      "sa_score": 2.19175542,
+      "tpsa": 37.3
+    },
+    "naphthalene": {
+      "canonical_smiles": "c1ccc2ccccc2c1",
+      "exact_mol_wt": 128.0626,
+      "heavy_atom_count": 10,
+      "mol_logp": 2.8398,
+      "mol_wt": 128.174,
+      "num_hba": 0,
+      "num_hbd": 0,
+      "num_rings": 2,
+      "num_rotatable_bonds": 0,
+      "qed": 0.5114312,
+      "sa_score": 1.0,
+      "tpsa": 0.0
+    },
+    "paracetamol": {
+      "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+      "exact_mol_wt": 151.063329,
+      "heavy_atom_count": 11,
+      "mol_logp": 1.3506,
+      "mol_wt": 151.165,
+      "num_hba": 2,
+      "num_hbd": 2,
+      "num_rings": 1,
+      "num_rotatable_bonds": 1,
+      "qed": 0.5950262,
+      "sa_score": 1.4072988,
+      "tpsa": 49.33
+    },
+    "salicylic_acid": {
+      "canonical_smiles": "O=C(O)c1ccccc1O",
+      "exact_mol_wt": 138.031694,
+      "heavy_atom_count": 10,
+      "mol_logp": 1.0904,
+      "mol_wt": 138.122,
+      "num_hba": 2,
+      "num_hbd": 2,
+      "num_rings": 1,
+      "num_rotatable_bonds": 1,
+      "qed": 0.61025851,
+      "sa_score": 1.42511039,
+      "tpsa": 57.53
+    }
+  }
+}

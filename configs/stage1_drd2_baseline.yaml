@@ -1,0 +1,13 @@
+# Stage 1 — DRD2 prior-only baseline
+# All paths are absolute-or-repo-relative and must exist before the run.
+
+experiment_dir: experiments/stage1-drd2-baseline
+prior_file: /home/hadim/src/REINVENT4/priors/reinvent.prior
+reinvent4_repo: /home/hadim/src/REINVENT4
+reference_csv: data/reference/chembl_drd2_actives.csv
+num_smiles: 10000
+seed: 42
+device: cuda:0
+target: DRD2
+reference_ligand: risperidone
+reference_pdb: 6CM4

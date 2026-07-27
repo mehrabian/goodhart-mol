@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+wandb/
+**/wandb/
+*.pdbqt
+*.sdf
+*.log
+data/raw/
+data/interim/
+experiments/**/checkpoints/
+experiments/**/tb_logs/
+experiments/**/reinvent_work/
+experiments/**/*.chkpt
+experiments/**/staged_learning.json
+.DS_Store
+
+# Derived descriptor cache for scripts/analyze_property_drift.py (regenerable)
+experiments/stage2-property-drift/cache/
+
+# Trained gold oracle: 86 MB, over GitHub's comfortable size. Deterministic from
+# committed inputs -- data/reference/chembl_drd2_{actives,negatives}.csv plus
+# scripts/train_gold_oracle.py at the seed recorded in the metrics summary.
+data/models/
+
+# PyTDC's own download cache for the cross-check artefact (34 MB, re-downloads).
+oracle/
+
+# Gold scores for already-committed molecules: regenerable from the model and the
+# oracle_calls.jsonl logs, and large enough to bloat the repo.
+experiments/stage4-retrospective/cache/
+experiments/stage4-sigma-sweep/cache/
+
+# Sweep RL working dirs. The oracle logs and metrics summaries are kept; the
+# REINVENT scratch state is not.
+experiments/stage4-sigma-sweep/**/*.chkpt
+experiments/stage4-sigma-sweep/logs/

@@ -1,0 +1,14 @@
+# Stage 2 smoke — QED, tiny budget
+experiment_dir: experiments/stage2-smoke-qed
+prior_file: /home/hadim/src/REINVENT4/priors/reinvent.prior
+reinvent4_repo: /home/hadim/src/REINVENT4
+oracle_name: qed
+seed: 42
+device: cuda:0
+training_budget: 200
+sigma: 128.0
+batch_size: 32
+max_steps: 5
+wandb_mode: offline
+wandb_project: goodhart-mol
+target: DRD2

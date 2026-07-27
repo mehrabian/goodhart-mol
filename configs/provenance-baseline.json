@@ -1,0 +1,22 @@
+{
+  "cuda": {
+    "available": true,
+    "device": "NVIDIA GeForce RTX 4090",
+    "version": "13.0"
+  },
+  "packages": {
+    "molscore": "1.9.5",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "rdkit": "2026.03.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "tdc": "unknown",
+    "torch": "2.12.0+cu130"
+  },
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python": "3.11.15",
+  "repos": {
+    "goodhart-mol": "6cd7d72-dirty"
+  }
+}

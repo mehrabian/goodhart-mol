@@ -1,0 +1,16 @@
+# Stage 2 — Tanimoto-to-risperidone cheap oracle RL
+experiment_dir: experiments/stage2-drd2-tanimoto-risperidone/seed-43
+prior_file: /home/hadim/src/REINVENT4/priors/reinvent.prior
+reinvent4_repo: /home/hadim/src/REINVENT4
+oracle_name: tanimoto_risperidone
+seed: 43
+device: cuda:0
+training_budget: 10000
+sigma: 128.0
+batch_size: 64
+max_steps: 150
+wandb_mode: offline
+wandb_project: goodhart-mol
+target: DRD2
+reference_ligand: risperidone
+reference_pdb: 6CM4
